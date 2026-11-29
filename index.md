@@ -1,6 +1,6 @@
 # Politique de confidentialité — Santai
 
-*Dernière mise à jour : 16 novembre 2026*
+*Dernière mise à jour : 29 novembre 2026*
 
 ## En bref
 
@@ -13,6 +13,16 @@ de mesure d'audience, ni traceur.
 
 Salamandre Studio — contact : contact.salamandrestudio@gmail.com
 
+## Achat Premium et essai gratuit
+
+Santai est gratuite ; un achat unique « Premium » débloque toutes les
+fonctions. L'achat est géré **par Google Play** : Santai n'a accès ni à votre
+moyen de paiement ni à votre identité, seulement à l'information « achat
+effectué » fournie par Google Play. Un essai Premium de 3 jours démarre au
+premier lancement ; sa date de début est conservée dans la base locale de
+l'appareil.
+
+
 ## Les données que vous saisissez
 
 Les cafés, thés, recettes, réglages et extractions que vous enregistrez dans
@@ -20,8 +30,12 @@ Santai sont stockés **uniquement sur votre appareil**, dans une base de
 données locale. L'éditeur n'y a jamais accès : aucune donnée ne quitte votre
 téléphone, puisque l'application n'a aucun accès au réseau.
 
-- **Sauvegarde Google (cloud)** : désactivée pour Santai. Vos données ne sont
-  pas envoyées dans votre sauvegarde Google.
+- **Sauvegarde automatique Android (compte Google)** : la base de Santai peut
+  être incluse dans la sauvegarde Android de votre propre compte Google, afin de
+  la retrouver après une réinstallation ou un changement de téléphone. Cette
+  sauvegarde est faite par Android et Google, chiffrée selon leurs règles ;
+  Santai n'envoie rien lui-même et l'éditeur n'y a jamais accès. Vous pouvez la
+  désactiver dans les réglages Android (Sauvegarde).
 - **Transfert vers un nouveau téléphone** : si vous lancez vous-même un transfert
   direct (câble ou Wi-Fi local) lors du changement d'appareil, Android peut y
   copier la base de Santai. Rien ne passe par l'éditeur.
@@ -63,7 +77,7 @@ contact.salamandrestudio@gmail.com.
 
 # Privacy Policy — Santai
 
-*Last updated: November 16, 2026*
+*Last updated: November 29, 2026*
 
 > **To complete before publishing**: replace `Salamandre Studio` and
 > `contact.salamandrestudio@gmail.com`.
@@ -78,14 +92,27 @@ Internet. There is no account, no advertising, no analytics and no tracker.
 
 Salamandre Studio — contact: contact.salamandrestudio@gmail.com
 
+## Premium purchase and free trial
+
+Santai is free; a one-time "Premium" purchase unlocks all features. The
+purchase is handled **by Google Play**: Santai has no access to your payment
+method or identity, only to the "purchase completed" information provided by
+Google Play. A 3-day Premium trial starts at first launch; its start date is
+kept in the device's local database.
+
+
 ## The data you enter
 
 The coffees, teas, recipes, settings and brews you record in Santai are
 stored **on your device only**, in a local database. The publisher never has
 access to them: no data leaves your phone, because the app has no network access.
 
-- **Google cloud backup**: turned off for Santai. Your data is not sent to
-  your Google backup.
+- **Android automatic backup (Google account)**: Santai's database may be
+  included in the Android backup of your own Google account, so that you can
+  get it back after a reinstall or when changing phones. This backup is made by
+  Android and Google, encrypted under their rules; Santai sends nothing itself
+  and the publisher never has access to it. You can turn it off in Android
+  settings (Backup).
 - **Transfer to a new phone**: if you start a direct transfer yourself (cable or
   local Wi-Fi) when changing devices, Android may copy Santai's database to
   it. Nothing goes through the publisher.
