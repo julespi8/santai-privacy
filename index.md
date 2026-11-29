@@ -66,7 +66,7 @@ contact.salamandrestudio@gmail.com.
 *Last updated: November 16, 2026*
 
 > **To complete before publishing**: replace `Salamandre Studio` and
-> `[CONTACT E-MAIL ADDRESS]`.
+> `contact.salamandrestudio@gmail.com`.
 
 ## In short
 
@@ -76,7 +76,7 @@ Internet. There is no account, no advertising, no analytics and no tracker.
 
 ## Who is responsible
 
-Salamandre Studio — contact: [CONTACT E-MAIL ADDRESS]
+Salamandre Studio — contact: contact.salamandrestudio@gmail.com
 
 ## The data you enter
 
@@ -120,4 +120,4 @@ with a new update date.
 ## Your rights
 
 Since the publisher processes no personal data, there is nothing to access,
-correct or delete on its side. For any question: [CONTACT E-MAIL ADDRESS].
+correct or delete on its side. For any question: contact.salamandrestudio@gmail.com.
