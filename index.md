@@ -1,6 +1,6 @@
 # Politique de confidentialité — Santai
 
-*Dernière mise à jour : 29 novembre 2026*
+*Dernière mise à jour : 30 décembre 2026*
 
 ## En bref
 
@@ -13,15 +13,12 @@ de mesure d'audience, ni traceur.
 
 Salamandre Studio — contact : contact.salamandrestudio@gmail.com
 
-## Achat Premium et essai gratuit
+## Achat Premium
 
-Santai est gratuite ; un achat unique « Premium » débloque toutes les
-fonctions. L'achat est géré **par Google Play** : Santai n'a accès ni à votre
-moyen de paiement ni à votre identité, seulement à l'information « achat
-effectué » fournie par Google Play. Un essai Premium de 3 jours démarre au
-premier lancement ; sa date de début est conservée dans la base locale de
-l'appareil.
-
+Santai propose une version gratuite limitée ; un achat unique « Premium »
+débloque toutes les fonctions. L'achat est géré **par Google Play** : Santai
+n'a accès ni à votre moyen de paiement ni à votre identité, seulement à
+l'information « achat effectué » fournie par Google Play.
 
 ## Les données que vous saisissez
 
@@ -77,10 +74,7 @@ contact.salamandrestudio@gmail.com.
 
 # Privacy Policy — Santai
 
-*Last updated: November 29, 2026*
-
-> **To complete before publishing**: replace `Salamandre Studio` and
-> `contact.salamandrestudio@gmail.com`.
+*Last updated: December 30, 2026*
 
 ## In short
 
@@ -92,14 +86,12 @@ Internet. There is no account, no advertising, no analytics and no tracker.
 
 Salamandre Studio — contact: contact.salamandrestudio@gmail.com
 
-## Premium purchase and free trial
+## Premium purchase
 
-Santai is free; a one-time "Premium" purchase unlocks all features. The
-purchase is handled **by Google Play**: Santai has no access to your payment
-method or identity, only to the "purchase completed" information provided by
-Google Play. A 3-day Premium trial starts at first launch; its start date is
-kept in the device's local database.
-
+Santai offers a limited free version; a one-time "Premium" purchase unlocks
+all features. The purchase is handled **by Google Play**: Santai has no access
+to your payment method or identity, only to the "purchase completed"
+information provided by Google Play.
 
 ## The data you enter
 
